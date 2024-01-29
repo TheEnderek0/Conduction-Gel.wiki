@@ -19,7 +19,7 @@ Place it in void. It serves the purpose of having the logic this script needs. Y
 Besides that it also has a gel bomb launcher built-in used for development needs. You can fire these functions (for example from a game_ui) to use it:
 ![image](https://github.com/TheEnderek0/Conduction-Gel/assets/67070613/06f2b2a9-e1e9-42fa-b7b4-2adf38ac37e8)
 [ True is for placing gel, False for cleansing ]
-### Developer mode needs to be set to at least 1 for it to work!
+### Developer mode needs to be set to at least 1 for the bomb launcher to work!
 _________________________________
 ## `trigger.vmf`
 It's a simple trigger instance containing one 128x128x128 trigger setup to fire when a `prop_paint_bomb` touches it.
