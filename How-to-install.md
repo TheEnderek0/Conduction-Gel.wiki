@@ -7,7 +7,7 @@ Then click the green *Code* button, then download as zip.
 
 ![image](https://github.com/TheEnderek0/Conduction-Gel/assets/67070613/e120a103-5c1f-470c-aa6f-449f882e8701)
 
-## Alternatively if you know what you're doing you can just clone the repository.
+### Alternatively if you know what you're doing you can just clone the repository.
 ____________________________________________________________
 ## Mounting
 Now you have a zip file, unpack it and you'll have a couple of folders.
