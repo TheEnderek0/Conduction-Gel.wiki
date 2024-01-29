@@ -11,8 +11,8 @@ Then click the green *Code* button, then download as zip.
 ____________________________________________________________
 ## Mounting
 Now you have a zip file, unpack it and you'll have a couple of folders.
-You will need to mount the `instances`, `materials`, `particles` and `scripts` folders. If you are mapping for P2CE (not a mod) I recommend dropping these folders onto the `p2ce/custom` folder in your Portal 2 Community Edition installation folder.
-
+You will need to mount the `materials`, `particles` and `scripts` folders. If you are mapping for P2CE (not a mod) I recommend dropping these folders onto the `p2ce/custom` folder in your Portal 2 Community Edition installation folder.
+You will also need to put the `instances` folder in your mapping space (where you keep the maps). These instances are crucial.
 This should make everything be mounted properly.
 ____________________________________________________________
 ## (Optional) User Created Package
